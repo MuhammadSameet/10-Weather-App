@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 10</title>
+    <link rel="stylesheet" href="WeatherApp.css">
+</head>
+
+<body>
+
+    <div id="container" class="container">
+        <div class="div1">
+            <div class="input-div">
+                <input id="input" type="search" placeholder="Enter a city name">
+                <button id="search-btn">Search</button>
+            </div>
+            <div class="api-div">
+                <img width="60px" src="https://weather.p.kuldeep.tech/assets/01d-4b08b331.svg" alt="">
+                <span style="font-size: 30px;"> <span id="data" class="data">0</span> ºC</span>
+                <h2 id="weather"></h2>
+                <h2 id="country-Name"></h2>
+            </div>
+
+            <ul class="short-data-div" style="list-style: none;">
+                <li>
+                    <h3>Avg Temp:</h3>
+                    <h4 id="Avg-Temp">0.0 ºC</h4>
+                </li>
+                <li>
+                    <h3>Min Temp:</h3>
+                    <h4 id="Min-Temp">0.0 ºC</h4>
+                </li>
+                <li> 
+                    <h3>Max Temp:</h3>
+                    <h4 id="Max-Temp">0.0 ºC</h4>
+                </li>
+            </ul>
+
+        </div>
+
+        <div class="div1">
+            <ul class="short-data-div" style="list-style: none; ">
+                <li>
+                    <h3>Moisture:</h3>
+                    <h4 id="Moisture">0%</h4>
+                </li>
+                <li>
+                    <h3>Wind:</h3>
+                    <h4 id="Wind">0.0 m/s</h4>
+                </li>
+                <li>
+                    <h3>Clouds:</h3>
+                    <h4 id="Clouds">0%</h4>
+                </li>
+            </ul>
+
+        </div>
+    </div>
+
+    <script src="WeatherApp.js"></script>
+</body>
+
+</html>
